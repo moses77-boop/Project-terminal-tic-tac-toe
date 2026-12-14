@@ -29,7 +29,7 @@ export function validateMove(move, board) {
   const columnIndex = column - 1;
 
   if (board[rowIndex][columnIndex] !== "_") {
-    console.log("Try again...");
+    console.log("Tile taken, try again...");
   } else {
     return board[rowIndex][columnIndex] === "_";
   }
